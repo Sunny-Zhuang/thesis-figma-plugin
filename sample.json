@@ -1,0 +1,57 @@
+{
+  "type": "Page",
+  "layout": {
+    "padding": "12 6",
+    "direction": "vertical",
+     "background/background-url": "",
+     "radius": 16,
+     "wholeScreen": "100%",
+     "testid": "Page-layout-padding24"
+  },
+  "children": [
+    {
+      "type": "Module",
+      "name": "SearchBar",
+      "layout": {
+        "direction": "vertical",
+        "align": "center",
+        "gapTop": 12,
+        "padding": 12,
+        "testid": "SearchBar-layout-gap12"
+      },
+      "children": [
+        {
+          "type": "View", 
+          "testid": "SearchBar-child-Text",
+          "children": [
+            {
+              "type": "Icon",
+              "gapRight": 12,
+              "color": "#000000",
+              "font-size": 16
+            }
+            ,{
+              "type": "Text",
+              "text": "Search",
+              "color": "#000000",
+              "font-size": 16
+            }
+          ]
+        },
+        {
+          "type": "Input", 
+          "testid": "SearchBar-child-Input",
+          "placeholder": "Search",
+          "color": "#000000",
+          "border": "1px solid #000000",
+          "font-size": 16
+        },
+        {
+          "type": "Button", 
+          "testid": "SearchBar-child-Button",
+          "content": "go"
+        }
+      ]
+    }
+  ]
+}
